@@ -1,4 +1,7 @@
+<h1 align="center">Hi 👋, I'm Sindhu Thanikonda</h1>
+<h3 align="center">Full Stack Software Engineer | Founding Engineer Mindset | AI & Cloud Enthusiast</h3>
 
+---
 ### 💻 Languages
 <p align="left"> 
 <a href="https://go.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/></a>&nbsp;&nbsp;
